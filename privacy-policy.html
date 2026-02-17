@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — 1 Minute More</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #0a0a0f;
+      --surface: #111118;
+      --border: rgba(255,255,255,0.07);
+      --accent: #c8102e;
+      --text: #e8e8f0;
+      --muted: #6b6b80;
+      --white: #ffffff;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300;
+      font-size: 16px;
+      line-height: 1.75;
+      min-height: 100vh;
+    }
+
+    /* Header */
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 2rem 0;
+      position: sticky;
+      top: 0;
+      background: rgba(10,10,15,0.92);
+      backdrop-filter: blur(12px);
+      z-index: 100;
+    }
+
+    .header-inner {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 2rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .app-name {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.6rem;
+      letter-spacing: 0.05em;
+      color: var(--white);
+    }
+
+    .app-name span {
+      color: var(--accent);
+    }
+
+    .pill {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+    }
+
+    /* Main */
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 4rem 2rem 6rem;
+    }
+
+    /* Hero */
+    .hero {
+      margin-bottom: 4rem;
+      padding-bottom: 3rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero h1 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(3rem, 8vw, 5.5rem);
+      line-height: 0.95;
+      letter-spacing: 0.02em;
+      color: var(--white);
+      margin-bottom: 1.5rem;
+    }
+
+    .hero h1 em {
+      font-style: normal;
+      color: var(--accent);
+    }
+
+    .meta {
+      display: flex;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .meta-item {
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+    }
+
+    .meta-label {
+      font-size: 0.7rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .meta-value {
+      font-size: 0.9rem;
+      color: var(--text);
+      font-weight: 400;
+    }
+
+    /* Sections */
+    section {
+      margin-bottom: 3rem;
+    }
+
+    .section-number {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 0.75rem;
+      letter-spacing: 0.2em;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+
+    h2 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.8rem;
+      letter-spacing: 0.05em;
+      color: var(--white);
+      margin-bottom: 1rem;
+    }
+
+    p {
+      color: var(--text);
+      margin-bottom: 1rem;
+    }
+
+    p:last-child { margin-bottom: 0; }
+
+    /* Callout */
+    .callout {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      padding: 1.25rem 1.5rem;
+      border-radius: 0 8px 8px 0;
+      margin: 1.5rem 0;
+    }
+
+    .callout p {
+      font-weight: 500;
+      color: var(--white);
+      margin: 0;
+    }
+
+    /* Contact */
+    .contact-block {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem;
+      margin-top: 1rem;
+    }
+
+    .contact-block a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 400;
+    }
+
+    .contact-block a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-row {
+      display: flex;
+      gap: 0.75rem;
+      align-items: baseline;
+      padding: 0.6rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .contact-row:last-child { border-bottom: none; }
+
+    .contact-row .label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+      min-width: 70px;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2rem;
+      text-align: center;
+    }
+
+    footer p {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    footer a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    footer a:hover { color: var(--text); }
+
+    @media (max-width: 600px) {
+      .meta { gap: 1.25rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <span class="app-name">1 MINUTE <span>MORE</span></span>
+      <span class="pill">Privacy Policy</span>
+    </div>
+  </header>
+
+  <main>
+
+    <div class="hero">
+      <h1>YOUR DATA<br>STAYS <em>YOURS.</em></h1>
+      <div class="meta">
+        <div class="meta-item">
+          <span class="meta-label">Effective Date</span>
+          <span class="meta-value">February 17, 2026</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Last Updated</span>
+          <span class="meta-value">February 17, 2026</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Developer</span>
+          <span class="meta-value">Exit Strategy Productions</span>
+        </div>
+      </div>
+    </div>
+
+    <section>
+      <div class="section-number">01 — OVERVIEW</div>
+      <h2>Simple App. Simple Policy.</h2>
+      <p>1 Minute More is a countdown timer. That's it. This Privacy Policy explains how we handle your information — which, in short, we don't.</p>
+      <div class="callout">
+        <p>We do not collect, store, transmit, or share any personal information. Ever.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-number">02 — INFORMATION WE COLLECT</div>
+      <h2>Nothing.</h2>
+      <p>1 Minute More is fully offline. The app does not collect any data from you — not your name, location, usage patterns, device identifiers, or anything else.</p>
+      <p>All timer settings, presets, and warning configurations are stored locally on your device and are never transmitted anywhere.</p>
+    </section>
+
+    <section>
+      <div class="section-number">03 — DATA STORAGE</div>
+      <h2>Local Only.</h2>
+      <p>Any data you create within the app — timer configurations, saved presets, and warning thresholds — exists exclusively on your device using Apple's local storage framework. We have no access to this data and cannot retrieve it.</p>
+    </section>
+
+    <section>
+      <div class="section-number">04 — THIRD-PARTY SERVICES</div>
+      <h2>None.</h2>
+      <p>1 Minute More does not integrate with any third-party analytics platforms, advertising networks, crash reporting tools, or data collection services of any kind.</p>
+    </section>
+
+    <section>
+      <div class="section-number">05 — CHILDREN'S PRIVACY</div>
+      <h2>Safe for Everyone.</h2>
+      <p>Because we collect no data from anyone, 1 Minute More is safe for users of all ages, including children under 13. We do not knowingly — or unknowingly — collect information from any user.</p>
+    </section>
+
+    <section>
+      <div class="section-number">06 — CHANGES TO THIS POLICY</div>
+      <h2>Staying Transparent.</h2>
+      <p>If we update this Privacy Policy, we will update the "Last Updated" date at the top of this page. Continued use of the App after any changes constitutes acceptance of the updated policy.</p>
+      <p>We do not anticipate meaningful changes — a timer that collects no data is unlikely to start collecting data.</p>
+    </section>
+
+    <section>
+      <div class="section-number">07 — CONTACT</div>
+      <h2>Get in Touch.</h2>
+      <p>If you have any questions about this Privacy Policy, you can reach us here:</p>
+      <div class="contact-block">
+        <div class="contact-row">
+          <span class="label">Company</span>
+          <span>Exit Strategy Productions</span>
+        </div>
+        <div class="contact-row">
+          <span class="label">Email</span>
+          <a href="mailto:s@exitstrategy.productions">s@exitstrategy.productions</a>
+        </div>
+        <div class="contact-row">
+          <span class="label">Support</span>
+          <a href="https://exitstrategy.productions/pages/support" target="_blank">exitstrategy.productions/pages/support</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 <a href="https://exitstrategy.productions" target="_blank">Exit Strategy Productions</a> · 1 Minute More</p>
+  </footer>
+
+</body>
+</html>
